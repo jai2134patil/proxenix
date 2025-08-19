@@ -1,0 +1,42 @@
+.chat-container {
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.chat-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.chat-box {
+  border: 1px solid #ccc;
+  padding: 10px;
+  height: 300px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  background-color: #f9f9f9;
+}
+
+.chat-message {
+  padding: 5px 0;
+}
+
+.chat-input {
+  padding: 10px;
+  width: 70%;
+  border: 1px solid #ccc;
+  margin-right: 5px;
+}
+
+.chat-button {
+  padding: 10px 20px;
+  background: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.chat-button:hover {
+  background: darkblue;
+}
